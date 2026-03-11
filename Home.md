@@ -6,9 +6,9 @@
 
 ## 目录
 
-- [部署/升级/故障排查](./deployment.md)
-- [配置说明](./configuration.md)
-- [功能模块说明](./modules.md)
+- [部署/升级/故障排查](./deployment)
+- [配置说明](./configuration)
+- [功能模块说明](./modules)
 
 ## 适用人群
 
